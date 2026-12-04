@@ -7,6 +7,14 @@ description: Use when implementing, refactoring, or reviewing code. Examine how 
 
 When the affected code passes or transforms data, trace the producer-to-consumer path. Include serialization, conversions, intermediate values, forwarding wrappers, and adapters along that path.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | データを受け渡すコードを実装・改修する |
+| テスト・検証 | データを受け渡すテストコードを実装する |
+| レビュー | コードの変更をレビューする |
+
 ## Core rule
 
 Trace the complete data path from producer to consumer and prefer the most direct path that preserves required meaning, contracts, and behavior.
